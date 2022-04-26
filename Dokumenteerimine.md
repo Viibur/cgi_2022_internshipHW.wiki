@@ -1,1 +1,1 @@
-Siia tuleb dokumentatsioon
+Siia tuleb kasutatud tehnoloogiad
