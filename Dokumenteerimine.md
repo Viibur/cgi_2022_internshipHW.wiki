@@ -1,1 +1,0 @@
-Siia tuleb kasutatud tehnoloogiad
