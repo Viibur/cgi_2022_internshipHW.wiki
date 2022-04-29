@@ -18,6 +18,8 @@ Kõige raskem oli kordinaatide komponentide vahelise suhtluse tööle saamine ja
 
 Eelnevad valmis, siis tegelesin natukene loetavuse ja kasutajasõbralikkusega. Erinevate vaikeväärtuste tõttu nägi programm suhteliselt rõve välja ja joondades elemendid ühele joonele sain lehe palju loetavamaks. Lisasin ka router'i ning teise lehe, kus kirjutasin lahti osad programmiga seonduvad mõisted, lisasin router'ile erinevad värvid olenevalt, mida nendega tehakse(kas on aktiivne leht või hiir peal). Lisasin ka teise nupu, mis arvutab päikse tõusu ja öö pikkust horisondi suhtes.
 
+Ma ei jäänud leaflet mapiga väga rahule. Terminaator joon kuvatakse ainult osa kaardi 
+
 
 Ajakuluks kõik kokku tuli kuskil ~15-16h. 
 
