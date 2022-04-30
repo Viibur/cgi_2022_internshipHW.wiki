@@ -11,17 +11,19 @@ Kõige raskem oli kordinaatide komponentide vahelise suhtluse tööle saamine ja
 
 **Etapp 3:**
 
-Öö piirjoone visuaalne kuvamine oli üks raskemaid osi sellest projektist. Mitte just keerukuse, vaid töötava(või tööle saadava) package'i leidmise tõttu. Seda ülesannet lahendas päris mitu erinevat moodulit, aga see mille ma lõpuks tööle sain, oli leaflet'i kaardi overlay, mis arvutas ja kuvas terminaator joone kaardile. Kui oleks kohe alustanud otsimist terminator mõistega, oleks vast lahendus kiiremini tulnud. Kuupäeva ja kellaaja valiku tegemine oli juba eelnevalt tehtud ja üks meetod hiljem töötas ka see.
+Öö piirjoone visuaalne kuvamine oli üks raskemaid osasid sellest projektist. Mitte just keerukuse, vaid töötava(või tööle saadava) package'i leidmise tõttu. Seda ülesannet lahendas päris mitu erinevat moodulit, aga see mille ma lõpuks tööle sain, oli leaflet'i kaardi overlay, mis arvutas ja kuvas terminaator joone kaardile. Kui oleks kohe alustanud otsimist terminator mõistega, oleks vast lahendus kiiremini tulnud. Kuupäeva ja kellaaja valiku tegemine oli juba eelnevalt tehtud ja üks meetod hiljem töötas ka see.
 
 
 **Etapp 4:**
 
 Eelnevad valmis, siis tegelesin natukene loetavuse ja kasutajasõbralikkusega. Erinevate vaikeväärtuste tõttu nägi programm suhteliselt rõve välja ja joondades elemendid ühele joonele sain lehe palju loetavamaks. Lisasin ka router'i ning teise lehe, kus kirjutasin lahti osad programmiga seonduvad mõisted, lisasin router'ile erinevad värvid olenevalt, mida nendega tehakse(kas on aktiivne leht või hiir peal). Lisasin ka teise nupu, mis arvutab päikse tõusu ja öö pikkust horisondi suhtes.
 
-Ma ei jäänud leaflet mapiga väga rahule. Terminaator joon kuvatakse ainult osa kaardi 
+Avastasin ka, et github laseb projekte hostida, misjärel proovisin ja sain ka tööle GitHub Pages: https://viibur.github.io/cgi_2022_internshipHW/
+
+Ma ei jäänud leaflet mapiga väga rahule. Terminaator joon kuvatakse ainult osa kaardil ja kui proovisin panna kaarti kindlate piirjoonte vahele, kadus terminator overlay ära. Kindlasti ei ole projekt ka visuaalselt väga ilus. Proovisin teha selle kergesti loetavaks ja kasutatavaks.
 
 
-Ajakuluks kõik kokku tuli kuskil ~15-16h. 
+Ajakuluks kõik kokku tuli kuskil ~16-17h.
 
 
 
